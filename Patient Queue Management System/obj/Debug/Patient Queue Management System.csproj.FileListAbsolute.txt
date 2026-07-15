@@ -1,0 +1,10 @@
+C:\Users\hp\Desktop\ICT404\Q2\Patient Queue Management System\Patient Queue Management System\bin\Debug\Patient Queue Management System.exe.config
+C:\Users\hp\Desktop\ICT404\Q2\Patient Queue Management System\Patient Queue Management System\bin\Debug\Patient Queue Management System.exe
+C:\Users\hp\Desktop\ICT404\Q2\Patient Queue Management System\Patient Queue Management System\bin\Debug\Patient Queue Management System.pdb
+C:\Users\hp\Desktop\ICT404\Q2\Patient Queue Management System\Patient Queue Management System\obj\Debug\Patient Queue Management System.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\ICT404\Q2\Patient Queue Management System\Patient Queue Management System\obj\Debug\Patient_Queue_Management_System.Form1.resources
+C:\Users\hp\Desktop\ICT404\Q2\Patient Queue Management System\Patient Queue Management System\obj\Debug\Patient_Queue_Management_System.Properties.Resources.resources
+C:\Users\hp\Desktop\ICT404\Q2\Patient Queue Management System\Patient Queue Management System\obj\Debug\Patient Queue Management System.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\ICT404\Q2\Patient Queue Management System\Patient Queue Management System\obj\Debug\Patient Queue Management System.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\ICT404\Q2\Patient Queue Management System\Patient Queue Management System\obj\Debug\Patient Queue Management System.exe
+C:\Users\hp\Desktop\ICT404\Q2\Patient Queue Management System\Patient Queue Management System\obj\Debug\Patient Queue Management System.pdb
